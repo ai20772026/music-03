@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-19-smoothness-preview",
+  "enabled": true,
+  "badge": "开发者提醒",
+  "title": "下个版本预告 · 全面流畅度与细节打磨",
+  "message": "感谢大家的支持与反馈！\n\n下一个版本我们将聚焦全端 UI 流畅度与底层性能优化：\n• 重点优化界面滑动、切页与动效帧率，消除掉帧卡顿\n• 集中清理各类边角小问题，让整个 App 日常运行始终保持丝滑稳定\n\n觉得好用欢迎点击下方关注我的 GitHub，给作者一点持续更新的动力，也能第一时间获取新版更新 🚀",
+  "ctaTitle": "关注我的 GitHub",
+  "ctaURL": "https://github.com/91vrvd",
+  "dismissTitle": "我知道了",
+  "actions": [
+    {
+      "title": "关注我的 GitHub",
+      "url": "https://github.com/91vrvd",
+      "icon": "person.crop.circle.badge.plus",
+      "style": "primary",
+      "dismissOnTap": true
+    }
+  ],
+  "imageURL": "",
+  "minVersion": "",
+  "maxVersion": "",
+  "expiresAt": "",
+  "showOnce": true
+}
