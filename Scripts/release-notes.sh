@@ -11,7 +11,7 @@ VERSION="${1:?usage: release-notes.sh <version> [--html]}"
 FORMAT="${2:-md}"
 
 SECTION="$(awk -v ver="$VERSION" '
-  /^## / { on = ($2 == ver); next }
+  /^## / { on = ($2 == ver || index($2, ver "（") == 1); next }
   on { print }
 ' "$ROOT/CHANGELOG.md")"
 

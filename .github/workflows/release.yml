@@ -81,8 +81,8 @@ jobs:
 
       - name: Extract release notes from CHANGELOG.md
         run: |
-          Scripts/release-notes.sh "$VERSION" > "$RUNNER_TEMP/notes.md"
-          Scripts/release-notes.sh "$VERSION" --html > "$RUNNER_TEMP/$APP_NAME-$VERSION.html"
+          Scripts/release-notes.sh "v$VERSION" > "$RUNNER_TEMP/notes.md"
+          Scripts/release-notes.sh "v$VERSION" --html > "$RUNNER_TEMP/$APP_NAME-$VERSION.html"
           if [ "$MAC_SIGNING" = adhoc ]; then
             cat docs/release/unsigned-mac-install.md >> "$RUNNER_TEMP/notes.md"
           fi
