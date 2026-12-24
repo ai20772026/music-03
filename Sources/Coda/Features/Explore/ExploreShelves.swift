@@ -27,7 +27,7 @@ struct ExploreView: View {
     }
 
     private func providerSection(_ provider: MusicProvider) -> some View {
-        let playlistSlots = provider.homeDiscoverySlots.filter { !$0.showsSongRows && $0 != .radios }
+        let playlistSlots = provider.homeDiscoverySlots.filter { !provider.showsSongRows($0) && $0 != .radios }
         let categories = ExploreCategory.all(of: [provider])
         let recommendationDestination: Destination = {
             if let slot = playlistSlots.first {
