@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-24-coda-018-merge-preview",
+  "enabled": true,
+  "badge": "版本融合预告",
+  "title": "官方版 Coda 0.1.8 即将发布 · 版本融合预告",
+  "message": "感谢大家一直以来的支持与陪伴！\n\n🚀 官方版 Coda 0.1.8 预计即将发布，届时增强版将第一时间跟进并完成版本融合升级，同步带来：\n• 融合官方 0.1.8 最新特性与增强版全部专属功能\n• 集中修复近期反馈的已知问题\n• 进一步优化 App 整体性能、流畅度与续航表现\n\n🛠️ 问题与建议征集\n大家在日常使用中如遇到任何 Bug、适配问题或有想加的新功能，欢迎点击下方按钮直接前往 GitHub 提交，我会逐条查看并纳入新版修复！\n\n🌟 也欢迎顺手关注我的 GitHub 账号，第一时间获取新版更新动态，给作者持续开发的动力！",
+  "ctaTitle": "前往 GitHub 提交问题",
+  "ctaURL": "https://github.com/91vrvd/Coda/issues",
+  "secondaryCTATitle": "关注我的 GitHub 账号",
+  "secondaryCTAURL": "https://github.com/91vrvd",
+  "dismissTitle": "我知道了",
+  "actions": [
+    {
+      "title": "前往 GitHub 提交问题",
+      "url": "https://github.com/91vrvd/Coda/issues",
+      "icon": "bubble.left.and.text.bubble.right",
+      "style": "primary",
+      "dismissOnTap": false
+    },
+    {
+      "title": "关注我的 GitHub 账号",
+      "url": "https://github.com/91vrvd",
+      "icon": "person.crop.circle.badge.plus",
+      "style": "secondary",
+      "dismissOnTap": false
+    }
+  ],
+  "imageURL": "",
+  "minVersion": "",
+  "maxVersion": "",
+  "expiresAt": "",
+  "showOnce": true
+}
