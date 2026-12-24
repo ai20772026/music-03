@@ -2690,8 +2690,6 @@ struct NowPlayingTrackMoreMenu: View {
             playbackControls
             Divider()
         }
-        actionBarMenuItems
-        Divider()
         LyricsSourceMenu()
         if showsLyricsAdjustment {
             lyricsTimingControls
@@ -2733,8 +2731,6 @@ struct NowPlayingTrackMoreMenu: View {
             playbackControls
             Divider()
         }
-        actionBarMenuItems
-        Divider()
         Button {
             Platform.copyToPasteboard(string: track.musicShareURL?.absoluteString ?? "")
             ToastCenter.shared.show(String(localized: "链接已复制"))
@@ -2767,18 +2763,6 @@ struct NowPlayingTrackMoreMenu: View {
 
         Divider()
         TrackDownloadActions(track: track, showsIcons: true)
-    }
-
-    @ViewBuilder
-    private var actionBarMenuItems: some View {
-        let items: [PlayerActionBarItem] = settings.enhancedFeaturesEnabled
-            ? settings.playerActionBarItems
-            : [.comments, .queue, .lyrics]
-        Section("播放器功能") {
-            ForEach(items) { item in
-                customActionBarButton(item, allowsArtwork: false, singleColumn: true, isPortrait: true)
-            }
-        }
     }
 
     @ViewBuilder

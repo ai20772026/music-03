@@ -5,7 +5,7 @@ struct PlatformExploreView: View {
     private var phoneLayout = PhonePageLayout()
 
     private var providers: [MusicProvider] {
-        AppPlatformRegistry.musicProviders(intersecting: aggregate.browsingProviders)
+        aggregate.browsingProviders
     }
 
     var body: some View {
@@ -34,13 +34,16 @@ struct PlatformExploreView: View {
 
     private func providerSection(_ provider: MusicProvider) -> some View {
         let playlistSlots = provider.homeDiscoverySlots.filter {
-            !$0.showsSongRows && $0 != .radios
+            !provider.showsSongRows($0) && $0 != .radios
         }
         let firstSlot = playlistSlots.first
         let recommendationTitle: String = firstSlot.map { provider.homeTitle(for: $0) } ?? String(localized: "推荐歌单")
-        let recommendationDestination: Destination = firstSlot.map {
-            .aggregate(.discovery(provider, $0))
-        } ?? .platformPlaylists(provider)
+        let recommendationDestination: Destination
+        if let firstSlot {
+            recommendationDestination = Destination.aggregate(AggregatePage.discovery(provider, firstSlot))
+        } else {
+            recommendationDestination = Destination.platformPlaylists(provider)
+        }
 
         return VStack(alignment: .leading, spacing: Theme.Spacing.control) {
             HStack {
